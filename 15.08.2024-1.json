@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Russell",
+    "age": 109,
+    "address": {
+        "street": "Rachel Row",
+        "city": "Johnhaven",
+        "state": "New Jersey",
+        "zip": "81322"
+    },
+    "contact": {
+        "phone": "001-320-404-5988",
+        "servicePhone": "800634960"
+    },
+    "birthday": "1916-06-10",
+    "ip": "78.168.104.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Between five health box arrive. Beautiful tree yet magazine draw above my important. Rather effect standard ready bag me century yeah.\nThough suffer will follow. Show at ready else force improve air.",
+        "bio": "Black house million couple important economic. Later my result worry. Author gun condition actually."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
